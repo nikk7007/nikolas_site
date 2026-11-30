@@ -30,8 +30,24 @@ Um push + `./ops/deploy.sh --go` e o site inteiro está atualizado.
   Caminhos internos do jogo devem ser **relativos** (ele vive em subpasta).
 - **Artigo**: pasta `artigos/<slug>/index.html` (copiar um artigo existente;
   caminhos **absolutos**) + card em `artigos/index.html` + URL no `sitemap.xml`.
-- **Mexeu em `css/site.css` ou `js/site.js`?** Suba o `?v=` em todo HTML que
-  carrega o arquivo: o Cloudflare segura css/js por semanas.
+- **Mexeu em `css/site.css`, `js/site.js` ou `js/data/*.js`?** Rode
+  `./ops/bump-version.sh` (sobe o `?v=` em todo HTML de uma vez): o Cloudflare
+  segura css/js por semanas.
+- **Projeto com `<noscript>` na home**: a vitrine é renderizada por JS; ao
+  adicionar um projeto, inclua-o também no `<noscript>` de `index.html`.
+
+## Dados repetidos (mudou, troque em todos)
+
+Site estático, sem build: estes valores vivem em vários arquivos. Ao mudar,
+faça busca e troca no repo inteiro.
+
+- **WhatsApp** `5519988284453` / `(19) 98828-4453`: home, artigos, `form/index.html`,
+  `form/form.js` e JSON-LD.
+- **E-mail** `contato@nikolasleme.com.br`: home, 404, `privacidade/`, `form/api/send.php`.
+- **Domínio** `https://nikolasleme.com.br`: canonical/OG/JSON-LD de cada página,
+  `sitemap.xml`, `robots.txt`, `form/api/send.php`.
+- **Imagem de compartilhamento**: `assets/og.png` (1200×630), usada por todas as páginas.
+- **Ano do rodapé** é automático (`data-year` + `js/site.js`).
 
 ## Segredos
 
