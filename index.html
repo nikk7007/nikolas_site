@@ -11,15 +11,25 @@
   <meta name="description" content="Desenvolvedor web em Limeira (SP). Crio sites, sistemas, aplicativos e automações pra negócios de Limeira, Campinas, Piracicaba e região." />
   <link rel="canonical" href="https://nikolasleme.com.br/" />
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="alternate icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+  <meta name="theme-color" content="#1c1e22" />
 
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="pt_BR" />
   <meta property="og:title" content="Nikolas Leme · Criação de sites, sistemas e apps em Limeira" />
-  <meta property="og:description" content="Construo sistemas e cuido dos detalhes que ninguém vê." />
+  <meta property="og:description" content="Desenvolvedor web em Limeira (SP). Crio sites, sistemas, aplicativos e automações pra negócios de Limeira, Campinas, Piracicaba e região." />
   <meta property="og:url" content="https://nikolasleme.com.br/" />
+  <meta property="og:site_name" content="Nikolas Leme" />
+  <meta property="og:image" content="https://nikolasleme.com.br/assets/og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Nikolas Leme: sites, sistemas e apps pra negócios, em Limeira (SP)." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://nikolasleme.com.br/assets/og.png" />
 
   <link rel="preload" href="/assets/fonts/inter-400-800.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="css/site.css?v=20261020b" />
+  <link rel="stylesheet" href="css/site.css?v=20261130" />
 
   <script type="application/ld+json">
   [
@@ -224,7 +234,15 @@ async (req, res) => {
             Uma amostra do que já saiu das minhas mãos: sites de cliente.
           </p>
         </div>
-        <div id="projects-cards" class="cards"></div>
+        <div id="projects-cards" class="cards">
+          <noscript>
+            <p>
+              Lemecc (<a href="https://lemecc.com.br">lemecc.com.br</a>),
+              Vipax (<a href="https://vipax.eco.br">vipax.eco.br</a>) e
+              Clínica Paraluppi (<a href="https://clinicaparaluppi.com.br">clinicaparaluppi.com.br</a>).
+            </p>
+          </noscript>
+        </div>
       </div>
     </section>
 
@@ -287,19 +305,20 @@ async (req, res) => {
 
   <footer class="site-foot">
     <div class="wrap">
-      <span>© 2026 Nikolas Leme Santos</span>
+      <span>© <span data-year>2026</span> Nikolas Leme Santos</span>
       <nav aria-label="Links externos">
         <a href="https://github.com/nikk7007" rel="me">GitHub</a>
         <a href="https://www.linkedin.com/in/nikolasleme" rel="me">LinkedIn</a>
         <a href="minisites/">Minisites</a>
         <a href="artigos/">Artigos</a>
+        <a href="privacidade/">Privacidade</a>
         <a href="form/">Briefing</a>
       </nav>
     </div>
   </footer>
 
-  <script src="js/data/projects.js?v=20261020" defer></script>
-  <script src="js/data/minisites.js?v=20261020" defer></script>
-  <script src="js/site.js?v=20260930" defer></script>
+  <script src="js/data/projects.js?v=20261130" defer></script>
+  <script src="js/data/minisites.js?v=20261130" defer></script>
+  <script src="js/site.js?v=20261130" defer></script>
 </body>
 </html>

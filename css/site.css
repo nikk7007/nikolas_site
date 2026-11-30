@@ -158,8 +158,8 @@ img { max-width: 100%; display: block; }
   .nav-toggle {
     display: block;
     position: relative;
-    width: 40px;
-    height: 40px;
+    width: 44px;
+    height: 44px;
     padding: 0;
     background: none;
     border: 0;
@@ -740,6 +740,9 @@ a.card:focus-visible {
 .section-foot { margin-top: clamp(28px, 4vh, 44px); }
 
 .arrow-link {
+  display: inline-block;
+  padding: 12px 0; /* área de toque >= 44px no celular */
+  margin: -12px 0; /* sem mexer no ritmo vertical do texto */
   font-weight: 600;
   font-size: 0.95rem;
   text-decoration: none;

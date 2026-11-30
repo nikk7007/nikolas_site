@@ -3,6 +3,11 @@
 (function () {
   "use strict";
 
+  // Ano do rodapé sempre atual (o HTML traz um valor de reserva).
+  document.querySelectorAll("[data-year]").forEach(function (n) {
+    n.textContent = new Date().getFullYear();
+  });
+
   // Capa tipográfica gerada na identidade (grafite + linhas ardósia + título),
   // usada enquanto um projeto não tem imagem própria.
   function coverSVG(title) {
