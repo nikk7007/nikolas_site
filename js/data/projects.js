@@ -10,7 +10,7 @@ window.NLS_PROJECTS = [
       "Site institucional de cliente: presença sóbria, rápida e fácil de manter, do domínio ao deploy.",
     cover: "assets/covers/lemecc.webp",
     link: "https://lemecc.com.br",
-    tags: ["Site", "Cliente"],
+    tags: ["Landing page", "Cliente"],
   },
   {
     title: "Vipax",
@@ -18,7 +18,7 @@ window.NLS_PROJECTS = [
       "Landing page de produto — estrutura enxuta, foco em conversão e carregamento instantâneo.",
     cover: "assets/covers/vipax.webp",
     link: "https://vipax.eco.br",
-    tags: ["Landing page", "Cliente"],
+    tags: ["Site", "Cliente"],
   },
   {
     title: "Clínica Paraluppi",
