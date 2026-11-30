@@ -20,4 +20,12 @@ window.NLS_PROJECTS = [
     link: "https://vipax.eco.br",
     tags: ["Landing page", "Cliente"],
   },
+  {
+    title: "Clínica Paraluppi",
+    description:
+      "Site de clínica odontológica: apresentação do especialista, localização e agendamento direto pelo WhatsApp.",
+    cover: "assets/covers/clinica-paraluppi.webp",
+    link: "https://clinicaparaluppi.com.br",
+    tags: ["Site", "Cliente"],
+  },
 ];
